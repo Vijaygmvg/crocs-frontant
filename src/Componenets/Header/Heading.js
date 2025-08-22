@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Heading() {
   return (
-    <div className="flex flex-row text-black gap-[10px] flex-nowrap h-[10vh] bg-slate-300 border-y-2 border-black">
+    <div className=" fixed top-[5vh] left-0 bottom-[15vh] right-1 flex flex-row text-black gap-[10px] flex-nowrap h-[10vh] bg-slate-300 border-y-2 border-black">
       <div className="flex justify-center items-center flex-[2] font-bold text-[100%] text-4xl m-auto">crocks</div>
       <div  className=" flex justify-center items-center flex-[1] m-auto">women </div>
       <div className=" flex justify-center items-center  flex-[0.7] m-auto">men </div>
