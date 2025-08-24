@@ -4,7 +4,7 @@ import 'react-responsive-carousel/lib/styles/carousel.min.css';
 
 export default function DealsCarlous() {
   return (
-    <div className="h-[5vh] bg-slate-400">
+    <div className="h-[5vh] bg-slate-50">
        <Carousel autoPlay infiniteLoop showThumbs={false} showStatus={false} showIndicators={false} showArrows={true}>
         <div className=" flex  items-center justify-center">
           <div className="text-xl ">New Arrivals: <bold>Summer Styles</bold>
