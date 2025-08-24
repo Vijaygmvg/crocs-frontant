@@ -9,6 +9,8 @@ import ShopByShihoruthe from './ShopByShihoruthe'
 import BuyGetFree from './BuyGetFree'
 import PersonalizeYourCrocks from './PersonalizeYourCrocks'
 import ColorFulLok from './ColorFulLok'
+import Services from './Services'
+import FeedBack from './FeedBack'
 
 export default function Content() {
   return (
@@ -24,6 +26,8 @@ export default function Content() {
         <BuyGetFree/>
         <PersonalizeYourCrocks/>
         <ColorFulLok/>
+        <Services/>
+        <FeedBack/>
         </div>
     </div>
   )
