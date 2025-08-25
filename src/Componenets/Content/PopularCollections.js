@@ -6,13 +6,12 @@ export default function PopularCollections() {
         <div className="flex flex-row justify-start font-bold text-3xl my-3">Popular Collections </div>
         <div className="flex flex-row flex-nowrap overflow-x-auto scrollbar-hide gap-4 h-[25vh]">
         <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img1.png"/></div>
-        <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img1.png"/></div>
-         <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img1.png"/></div>
-        <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img1.png"/></div>
-        <div className="min-w-[180px] bg-slate-300"><img src="/images/PopularCollections/img1.png"/></div>
-        <div className="min-w-[180px] bg-slate-300"><img src="/images/PopularCollections/img1.png"/></div>
-        <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img1.png"/></div>
-        <div className="min-w-[180px] bg-slate-300"><img src="/images/PopularCollections/img1.png"/></div>
+        <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img2.png"/></div>
+         <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img3.png"/></div>
+        <div className="min-w-[180px] bg-slate-300"> <img src="/images/PopularCollections/img4.png"/></div>
+        <div className="min-w-[180px] bg-slate-300"><img src="/images/PopularCollections/img5.png"/></div>
+        <div className="min-w-[180px] bg-slate-300"><img src="/images/PopularCollections/img6.png"/></div>
+       
         </div>
     </div>
   )

@@ -1,4 +1,5 @@
 import React from 'react';
+import HoverMenu from '../Content/HoverMenu';
 
 const Footer = () => {
   return (
@@ -69,6 +70,7 @@ const Footer = () => {
         <a href="#" className="hover:underline">Privacy Policy</a>
       </div>
     </footer>
+    
     </div>
   );
 };
